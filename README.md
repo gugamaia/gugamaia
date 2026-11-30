@@ -1,4 +1,33 @@
-### Olá, eu sou o Gustavo Maia. Sou facinado pelo mundo da tecnologia!
+---
+
+### 🚀 Projetos em Destaque (Back-End & APIs)
+
+<div align="center">
+  <a href="https://github.com/gugamaia/medclinic-api">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=gugamaia&repo=medclinic-api&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="medclinic-api" />
+  </a>
+  <a href="https://github.com/gugamaia/teste_tecnico_api">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=gugamaia&repo=teste_tecnico_api&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="teste_tecnico_api" />
+  </a>
+  <br/>
+  <a href="https://github.com/gugamaia/bookstore-manager-cli">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=gugamaia&repo=bookstore-manager-cli&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="bookstore-manager-cli" />
+  </a>
+</div>
+
+<br/>
+
+#### 📋 Visão Técnica & Arquitetura
+
+| Projeto | Domínio / Problema Resolvido | Stack Principal | Destaques Técnicos |
+| :--- | :--- | :--- | :--- |
+| **[medclinic-api](https://github.com/gugamaia/medclinic-api)** | Gestão de clínicas médicas, agendamentos e cadastros | `Node.js` `TypeScript` `PostgreSQL` | Modelagem relacional, regras de negócio e endpoints RESTful |
+| **[teste_tecnico_api](https://github.com/gugamaia/teste_tecnico_api)** | API robusta desenvolvida para avaliação técnica full-stack | `NestJS` `TypeScript` `Express` `PostgreSQL` | Arquitetura modular, validação de dados e boas práticas de API |
+| **[bookstore-manager-cli](https://github.com/gugamaia/bookstore-manager-cli)** | Controle de acervo, estoque e operações de livraria | `Node.js` `TypeScript` `PostgreSQL` | Persistência SQL direta, CLI estruturada e evolução para web |
+
+---
+
+<!-- ### Olá, eu sou o Gustavo Maia. Sou facinado pelo mundo da tecnologia!
 - 🖥🖋 Pós Graduando em Desenvolvimento de Software Automotivo (UNISenai);
 - 🖥🖋 Analise e Desenvolvimento de Sistemas (ADS);
 - 🖥🖋 Processos Gerenciais;
@@ -31,13 +60,14 @@
 ![PokeAPI](https://img.shields.io/badge/PokeAPI-FFCB05?style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 <br/><br/> -->
-
+<!--
 <div align="center">
   <a href="https://github.com/gugamaia">
   <img height="180em" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gugamaia&layout=compact&langs_count=7&theme=discord_old_blurple&include_all_commits=true&count_private=true"/> -->
+   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gugamaia&layout=compact&langs_count=7&theme=discord_old_blurple&include_all_commits=true&count_private=true"/>
 </div>
   
+    -->
   
 
   <!--
