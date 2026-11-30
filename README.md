@@ -4,7 +4,7 @@
 
 # Olá, sou Gustavo Maia 👋
 
-Desenvolvedor Backend / Fullstack focado na construção de sistemas robustos, escaláveis e com alta integridade de dados. Pós-graduado em **Desenvolvimento de Software Automotivo (SENAI)** e atuando com **Node.js**, **TypeScript** e **PostgreSQL**.
+Desenvolvedor Backend focado na construção de sistemas robustos, escaláveis e com alta integridade de dados. Pós-graduado em **Desenvolvimento de Software Automotivo (SENAI)** e atuando com **Node.js**, **TypeScript** e **PostgreSQL**.
 
 - 🔭 **Foco atual:** Arquitetura de software, resolução de concorrência e testes automatizados.
 - 🎓 **Formação:** Pós-graduação em Dev. de Software Automotivo (SENAI) | Análise e Desenvolvimento de Sistemas | Processos Gerenciais.
