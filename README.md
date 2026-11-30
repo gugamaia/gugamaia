@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=160&section=header&text=Gustavo%20Maia&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20%2F%20Fullstack%20Developer%20%7C%20Automotive%20Software%20Specialist&descAlignY=58&descSize=15" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=160&section=header&text=Gustavo%20Maia&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20%7C%20Automotive%20Software%20Specialist&descAlignY=58&descSize=15" width="100%" />
 </div>
 
 # Olá, sou Gustavo Maia 👋
